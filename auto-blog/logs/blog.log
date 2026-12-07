@@ -1513,3 +1513,12 @@
 [2026-12-06 15:28:28] blog.html reconstruit (184 articles)
 [2026-12-06 15:28:28] sitemap.xml mis a jour
 [2026-12-06 15:28:28] === Termine ===
+[2026-12-07 18:55:56] === Demarrage generation ===
+[2026-12-07 18:55:56] Sujet #13: Citadine, berline ou SUV : quel budget réel sur 5 ans
+[2026-12-07 18:55:57] RSS erreur: HTTP Error 429: Too Many Requests
+[2026-12-07 18:55:58] 6 actualites RSS
+[2026-12-07 18:55:58] Pas de cle ANTHROPIC_API_KEY -> fallback
+[2026-12-07 18:55:58] Article: blog-citadine-berline-ou-suv-quel-budget-reel-sur-5-ans-8.html (~239 mots, stock structure)
+[2026-12-07 18:55:58] blog.html reconstruit (185 articles)
+[2026-12-07 18:55:58] sitemap.xml mis a jour
+[2026-12-07 18:55:58] === Termine ===
