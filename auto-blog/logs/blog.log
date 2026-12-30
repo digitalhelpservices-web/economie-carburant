@@ -1701,3 +1701,12 @@
 [2026-12-29 14:49:15] blog.html reconstruit (207 articles)
 [2026-12-29 14:49:15] sitemap.xml mis a jour
 [2026-12-29 14:49:15] === Termine ===
+[2026-12-30 13:56:50] === Demarrage generation ===
+[2026-12-30 13:56:50] Sujet #12: Indemnités kilométriques pour les indépendants et auto-entrepreneurs
+[2026-12-30 13:56:51] RSS erreur: HTTP Error 429: Too Many Requests
+[2026-12-30 13:56:51] 6 actualites RSS
+[2026-12-30 13:56:51] Pas de cle ANTHROPIC_API_KEY -> fallback
+[2026-12-30 13:56:51] Article: blog-indemnites-kilometriques-pour-les-independants-et-auto-entreprene-9.html (~238 mots, stock structure)
+[2026-12-30 13:56:51] blog.html reconstruit (208 articles)
+[2026-12-30 13:56:51] sitemap.xml mis a jour
+[2026-12-30 13:56:51] === Termine ===
